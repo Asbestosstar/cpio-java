@@ -120,8 +120,9 @@ public class CpioOldLe extends KaitaiStruct {
         private void _read() {
             this.magic = this._io.readBytes(2);
             if (!(Arrays.equals(magic(), new byte[] { -57, 113 }))) {
-                throw new KaitaiStream.ValidationNotEqualError(new byte[] { -57, 113 }, magic(), _io(), "/types/file_header/seq/0");
+               throw new KaitaiStream.ValidationNotEqualError(new byte[] { -57, 113 }, magic(), _io(), "/types/file_header/seq/0");
             }
+
             this.deviceNumber = this._io.readU2le();
             this.inodeNumber = this._io.readU2le();
             this.mode = this._io.readU2le();
@@ -132,6 +133,8 @@ public class CpioOldLe extends KaitaiStruct {
             this.modificationTime = new FourByteUnsignedInteger(this._io, this, _root);
             this.pathNameSize = this._io.readU2le();
             this.fileSize = new FourByteUnsignedInteger(this._io, this, _root);
+            System.out.println(pathNameSize);
+
         }
         private byte[] magic;
         private int deviceNumber;

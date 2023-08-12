@@ -5,6 +5,7 @@ Java code for Parsing CPIO files
 Note: Most of this code is NOT mine, the vast majority is from  Kaitai Struct, it was just not easy to find the java version because you need to use their online generator for the default cpio ksv file, however I have added:
 1) A method for getting the File Name
 2) A main method for extraction to output
+3) WIP CPIO ACSII new / RPM CPIO parser that can extract files
 
 To extract, build the jar and run:
 java -jar cpio-java.jar filename.cpio /full/path/to/dir/

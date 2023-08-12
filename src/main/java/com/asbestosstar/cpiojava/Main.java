@@ -61,7 +61,9 @@ public class Main {
 		return new String(file.pathName());
 	}
 	
-	
+	public static String getFileName(CpioRpm.File file) {
+		return new String(file.pathName());
+	}
 	
 
 }
