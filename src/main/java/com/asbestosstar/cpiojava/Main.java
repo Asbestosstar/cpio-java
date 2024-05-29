@@ -31,6 +31,7 @@ public class Main {
 		try {
 			OutputStream outputStream = new FileOutputStream(args[1]+file_name);
 			outputStream.write(file.fileData());
+			outputStream.close();
 		} catch (Exception e) {
 			// TODO Auto-generated catch block
 			e.printStackTrace();
